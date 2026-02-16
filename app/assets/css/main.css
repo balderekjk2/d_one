@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@layer base {
+  [data-content-id^="pages/"] > :first-child:is(h1, h2):not(.revert) {
+    @apply text-primary! font-normal!;
+  }
+  .darkly,
+  [role="dialog"] {
+    --ui-text: oklch(92.9% 0.013 255.508);
+    --ui-text-dimmed: oklch(55.4% 0.046 257.417);
+    --ui-text-highlighted: #fff;
+    --ui-text-inverted: oklch(20.8% 0.042 265.755);
+    --ui-text-muted: oklch(70.4% 0.04 256.788);
+    --ui-text-toned: oklch(86.9% 0.022 252.894);
+    --ui-bg: oklch(20.8% 0.042 265.755);
+    --ui-bg-accented: oklch(37.2% 0.044 257.287);
+    --ui-bg-elevated: oklch(27.9% 0.041 260.031);
+    --ui-bg-inverted: #fff;
+    --ui-bg-muted: oklch(27.9% 0.041 260.031);
+    --ui-border: oklch(27.9% 0.041 260.031);
+    --ui-border-accented: oklch(37.2% 0.044 257.287);
+    --ui-border-inverted: #fff;
+    --ui-border-muted: oklch(37.2% 0.044 257.287);
+    --ui-error: oklch(70.4% 0.191 22.216);
+    --ui-info: oklch(70.7% 0.165 254.624);
+    --ui-primary: oklch(79.2% 0.209 151.711);
+    --ui-secondary: oklch(70.7% 0.165 254.624);
+    --ui-success: oklch(79.2% 0.209 151.711);
+    --ui-warning: oklch(85.2% 0.199 91.936);
+    @apply bg-default!;
+  }
+}
